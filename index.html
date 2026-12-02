@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Between Two Homes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <section id="intro-state" class="state active">
+        <div class="intro-content">
+            <p class="small-text">A story of identity, memory, and belonging</p>
+            <h1>Between Two Homes</h1>
+
+
+            <p>
+                Some belongings carry more than their weight.
+                Open the suitcase to explore the places that shaped me.
+            </p>
+
+            <button id="begin-button">Begin the Journey</button>
+        </div>
+    </section>
+
+    <section id="closed-state" class="state">
+        <h2>Every journey begins with a suitcase.</h2>
+        <p>Click the suitcase to open it.</p>
+
+        <canvas id="suitcase-hint" width="100" height="30"></canvas>
+
+        <button id="suitcase-button" class="image-button">
+            <img
+            src="images/closed-suitcase.jpg"
+            alt="Closed vintage suitcase"
+            id="closed-suitcase"
+            >
+        </button>
+    </section>
+
+    <section id="suitcase-state" class="state">
+        <div class="state-heading">
+
+        <p class="section-intro"> Six objects. Two homes. One identity.</p>
+            <h2>What should I unpack first?</h2>
+            <p id="progress-text">Memories discovered: 0 of 6 </p>
+        </div>
+
+        <div class="suitcase-container">
+    <img 
+        src="images/open-suitcase.jpg" 
+        alt="Open vintage suitcase" 
+        id="open-suitcase">
+
+        <button id="lebanon-button" class="destination-button">
+            Unpack Lebanon
+        </button>
+
+        <button id="canada-button" class="destination-button">
+            Unpack Canada
+        </button>
+        </div>
+    </section>
+       
+    <section id="lebanon-state" class="state memory-state">
+        <button id="lebanon-back-button" class="back-button">
+            Return to Suitcase
+        </button>
+
+        <div class="state-heading">
+            <p class="section-intro">Home as a memory</p>
+            <h2>Lebanon</h2>
+            <p>Choose an object to reveal what it carries.</p>
+        </div>
+
+        <div class="memory-grid">
+
+          <button 
+            id="coffee-memory"
+            class="memory-object"
+        >
+            <img
+                src="images/lebanon-coffee-pot.jpg"
+                alt="Traditional Lebanese coffee pot"
+                >
+                <span> Coffee Pot</span>
+            </button>
+        
+        <button
+            id="flag-memory"
+            class="memory-object"
+            >
+        <img
+            src="images/lebanon-flag.jpg"
+            alt="Lebanese flag"
+            >
+
+            <span> Lebanese Flag</span>
+        </button>
+            
+        <button
+            id="manoushe-memory"
+            class="memory-object"
+            >
+            <img
+                src="images/lebanon-manoushe.jpg" 
+                alt="Lebanese Manoushe">
+
+
+        <span> Man'oushe</span>
+        </button>
+        </div>
+    </section>
+       
+    <section id="canada-state" class="state memory-state">
+        <button id="canada-back-button" class="back-button">
+            Return to suitcase
+        </button>
+    
+    <div class="state-heading">
+        <p class="section-intro">Home as becoming</p>
+        <h2>Canada</h2>
+        <p>Choose an object to reveal what it carries.</p>
+    </div>
+
+    <div class="memory-grid">
+
+        <button
+        id="passport-memory"
+        class="memory-object"
+        >
+            <img
+                src="images/canada-passport.jpg"
+                alt="Canadian passport"
+                >
+            
+                <span>Passport</span>
+              </button>
+
+            <button
+                id="university-memory"
+                class="memory-object"
+                >
+                <img
+                    src="images/canada-university.jpg"
+                    alt="University life in Canada"
+                    >
+                <span>University</span>
+            </button>
+
+            <button
+                id="winter-memory"
+                class="memory-object"
+                >
+                <img
+                    src="images/canada-winter.jpg"
+                    alt="Canadian winter scene"
+                    >
+
+                <span>Winter</span>            
+            </button>
+
+       </div>
+    </section>
+       
+<section id="belonging-state" class="state">
+    <div class="final-content">
+        <p>After unpacking every memory...</p>
+        <h2>Where is home?</h2>
+
+        <p class="final-message">
+            Home is not one place replacing another. It is the space between where I come from and who I am becoming.
+        </p>
+    <div class="route">
+        <canvas id="art" width="600" height="400"></canvas>
+        
+        <div class="route-labels">
+            <span>Canada</span>
+            <span>Lebanon</span>
+
+        </div>
+    </div>
+    <button id="restart-button">Pack Again</button>
+    </div>
+    </section>
+
+    <div id="memory-overlay" class="hidden">
+    <div class="memory-card">
+        <button id="close-memory">×</button>
+        <h3 id="memory-title"></h3>
+        <p id="memory-message"></p>
+    </div>
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
